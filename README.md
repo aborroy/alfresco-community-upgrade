@@ -2,9 +2,9 @@
 
 Tools to rehearse an upgrade of Alfresco Community Edition to 26.2 on Docker, with your own data or with a generated test data set, and to check add-ons (JARs and AMPs) against the target version.
 
-The upgrade path and every manual step are explained in [docs/upgrade-path.md](docs/upgrade-path.md).
+The upgrade path and every manual step are explained in [docs/upgrade-path.md](docs/upgrade-path.md). The guide targets 26.3. The rehearsal tools and the results below use 26.2 as the target; 26.3 has the same Java, Tomcat, servlet API and search engine, and the 26.2 to 26.3 upgrade was tested separately.
 
-![Upgrade paths to Alfresco Community 26.2](docs/img/upgrade-paths.svg)
+![Upgrade paths to Alfresco Community 26.3](docs/img/upgrade-paths.svg)
 
 ## Tested upgrade paths
 

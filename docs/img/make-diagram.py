@@ -9,12 +9,13 @@ from pathlib import Path
 # Data: the target release and one row per source version (newest first).
 # "via" is an intermediate stop; "tested" marks rehearsed paths (solid lines); "solr" marks a Solr reindex.
 TARGET = {
-    "version": "26.2",
+    "version": "26.3",
     "runtime": "Java 21 / Tomcat 11 (jakarta)",
     "search": ["Alfresco Search Community", "OpenSearch or Elasticsearch", "Solr is no longer supported"],
     "arrival": ["1. Seed the cursor at the first", "    transaction", "2. maxGapAge=0, maxWindow=7d", "3. Compare index count and nodes", "4. Check the dead-letter index"],
 }
 SOURCES = [
+    {"version": "26.2.x", "runtime": "Java 21 / Tomcat 11", "search": "Alfresco Search Community", "tested": True},
     {"version": "26.1.x", "runtime": "Java 21 / Tomcat 11", "search": "Search Services 2.0", "tested": True},
     {"version": "25.x", "runtime": "Java 17 / Tomcat 10.1 (jakarta)", "search": "Search Services 2.0", "tested": True},
     {"version": "23.x", "runtime": "Java 17 / Tomcat 10.1 (jakarta)", "search": "Search Services 2.0", "tested": True},
@@ -108,11 +109,11 @@ for i, s in enumerate(SOURCES):
         parts.append(arrow(SRC_X + SRC_W, RAIL_X - 8, cy, dashed, "1 step"))
     parts.append(box(SRC_X, y, SRC_W, s["version"], s["runtime"], "Search: " + s["search"], dashed=dashed))
 
-# Blue rail: every path into the target passes the initial index
+# Blue rail: every path from Search Services (Solr) passes the initial index
 rail_top, rail_bottom = TOP - 6, rows_bottom + 6
 parts += [
     f'<rect x="{RAIL_X - 3}" y="{rail_top}" width="6" height="{rail_bottom - rail_top}" rx="3" fill="{BLUE}"/>',
-    pill(RAIL_X - 40, TOP - 30, "OpenSearch initial index, every path", BLUE, BLUE_BG),
+    pill(RAIL_X - 40, TOP - 30, "OpenSearch initial index, from Solr", BLUE, BLUE_BG),
 ]
 for i, _ in enumerate(SOURCES):
     parts.append(f'<circle cx="{RAIL_X}" cy="{TOP + i * ROW + BOX_H / 2}" r="6" fill="{BG}" stroke="{BLUE}" stroke-width="2.5"/>')
@@ -133,7 +134,7 @@ yy += 14
 box_h = 34 + 21 * len(TARGET["arrival"])
 parts += [
     f'<rect x="{tx + 18}" y="{yy}" width="{TGT_W - 36}" height="{box_h}" rx="10" fill="{BLUE_SOFT}" stroke="{BLUE}" stroke-opacity="0.35"/>',
-    text(tx + 34, yy + 25, "On arrival: initial search index", 13.5, 700, BLUE),
+    text(tx + 34, yy + 25, "From Solr: initial search index", 13.5, 700, BLUE),
 ]
 for j, line in enumerate(TARGET["arrival"]):
     parts.append(text(tx + 34, yy + 48 + j * 21, line.replace(' ', '&#160;') if line.startswith(' ') else line, 13, 400, INK))
@@ -148,7 +149,7 @@ parts += [
     pill(40 + pill_w("Solr reindex") / 2, ly + 32, "Solr reindex", ORANGE, ORANGE_BG),
     text(40 + pill_w("Solr reindex") + 14, ly + 36.5, "Only if you keep Solr at the 7.4.2 stop (Solr 4 to Search Services).", 13, 400, MUTED),
     f'<rect x="40" y="{ly + 55}" width="6" height="26" rx="3" fill="{BLUE}"/>',
-    text(60, ly + 72.5, f"OpenSearch initial index: required on every path into {TARGET['version']}. "
+    text(60, ly + 72.5, f"OpenSearch initial index: required on every path from Search Services (Solr) into {TARGET['version']}. "
          "The index is built again, and old content is not indexed by default.", 13, 400, MUTED),
 ]
 parts.append("</svg>")

@@ -1,21 +1,24 @@
 # Upgrade Path
 
-This page explains how to upgrade an existing Alfresco Community Edition installation to 26.2 with the fewest steps. It lists every manual operation you must do on the way, including the search re-index.
+This page explains how to upgrade an existing Alfresco Community Edition installation to 26.3 with the fewest steps. It lists every manual operation you must do on the way, including the search re-index.
 
 Every path marked as rehearsed was tested with a real repository: data created on an old release, upgraded, and then checked (users, sites, folders, version history, comments, tags, properties, content checksums, new uploads, PDF renditions and full-text search). The test project is public, so you can repeat the rehearsal with your own data: https://github.com/aborroy/alfresco-community-upgrade
 
+The paths from 26.1.x and older were rehearsed with 26.2.0 as the target. 26.3 has the same Java, Tomcat, servlet API and search engine as 26.2, so the same steps apply. The 26.2 to 26.3 path was tested with 26.3.0.
+
 ## Upgrade path
 
-![Upgrade paths to Alfresco Community 26.2](img/upgrade-paths.svg)
+![Upgrade paths to Alfresco Community 26.3](img/upgrade-paths.svg)
 
-| Current version | Path to 26.2 | Steps | Rehearsed |
+| Current version | Path to 26.3 | Steps | Rehearsed |
 | --- | --- | --- | --- |
-| 26.1.x | 26.1 -> 26.2 | 1 | Yes (26.1.0) |
-| 25.x | 25.x -> 26.2 | 1 | Yes (25.3.0) |
-| 23.x | 23.x -> 26.2 | 1 | Yes (23.4.1) |
-| 7.x | 7.x -> 26.2. Apply the latest 7.4 patch first if you are on 7.4 | 1 | Yes (7.4.2) |
-| 6.x | 6.x -> 26.2 | 1 | Yes (6.1.2) |
-| 5.2 | 5.2 -> 7.4.2 -> 26.2 | 2 | No |
+| 26.2.x | 26.2 -> 26.3 | 1 | Yes (26.2.0 to 26.3.0) |
+| 26.1.x | 26.1 -> 26.3 | 1 | Yes, to 26.2 (26.1.0) |
+| 25.x | 25.x -> 26.3 | 1 | Yes, to 26.2 (25.3.0) |
+| 23.x | 23.x -> 26.3 | 1 | Yes, to 26.2 (23.4.1) |
+| 7.x | 7.x -> 26.3. Apply the latest 7.4 patch first if you are on 7.4 | 1 | Yes, to 26.2 (7.4.2) |
+| 6.x | 6.x -> 26.3 | 1 | Yes, to 26.2 (6.1.2) |
+| 5.2 | 5.2 -> 7.4.2 -> 26.3 | 2 | No |
 
 For 5.2, the step to 7.4 is the documented upgrade path for that release. The 5.2 path was not rehearsed, because there is no 5.2 Docker image to build the test on.
 
@@ -27,7 +30,7 @@ In all rehearsals the repository upgraded its database schema on the first start
 - Rehearse the upgrade on a copy of your production data before you touch production.
 - Check your add-ons first (see "Check your add-ons" below). On most old installations this is the largest part of the work.
 - Plan a maintenance window for the search re-index, or keep Solr running as a rollback target during the migration (see "Search: initial index").
-- Install 26.2 in a new location. Do not upgrade binaries or configuration in place, so the old system stays ready to restart.
+- Install 26.3 in a new location. Do not upgrade binaries or configuration in place, so the old system stays ready to restart.
 
 ## What changes on the way
 
@@ -41,14 +44,16 @@ Versions read from the official Community Docker images.
 | 25.3.0 | 17 | 10.1 | `jakarta` | Search Services 2.0 |
 | 26.1.0 | 21 | 11 | `jakarta` | Search Services 2.0 |
 | 26.2.0 | 21 | 11 | `jakarta` | Alfresco Search Community (OpenSearch or Elasticsearch) |
+| 26.3.0 | 21 | 11 | `jakarta` | Alfresco Search Community (OpenSearch or Elasticsearch) |
 
-Breaking changes to review in the 26.2 release notes:
+Breaking changes to review in the 26.2 and 26.3 release notes:
 
 - Alfresco Search Services (Solr) is no longer supported. Use Alfresco Search Community with OpenSearch or Elasticsearch.
 - Java 21 and Tomcat 11 (from 26.1).
 - ActiveMQ 6 with authentication: the broker needs a user name and password.
 - v1 events are disabled. Check any integration that consumes repository events.
-- Share has its own patch versions (Share 26.2.1 for repository 26.2.0). Upgrade Share together with the repository.
+- Share has its own patch versions (for example Share 26.2.1 for repository 26.2.0). Upgrade Share together with the repository.
+- From 26.3, Maven artifacts (distribution ZIP, AMPs, SDK dependencies) are on `https://artifacts.hyland.dev/public/alfresco-public/maven/` instead of Nexus. Update build and download scripts.
 
 ## Upgrade steps
 
@@ -61,13 +66,13 @@ pg_dump -U alfresco -Fc alfresco > alfresco.dump
 cp -a /path/to/alf_data /backup/alf_data
 ```
 
-### 2. Install 26.2 in a new location
+### 2. Install 26.3 in a new location
 
 Use the distribution ZIP, Docker Compose or Helm. Check the Supported Platforms page for the database, message broker and search versions.
 
 ### 3. Restore the database
 
-Restore into the database server for 26.2. A dump can move to a newer PostgreSQL major version this way:
+Restore into the database server for 26.3. A dump can move to a newer PostgreSQL major version this way:
 
 ```bash
 pg_restore -U alfresco -d alfresco --no-owner alfresco.dump
@@ -79,7 +84,7 @@ Point `dir.root` at the copied content store.
 
 ### 4. Port the configuration
 
-Copy only your overrides into the new `alfresco-global.properties`. Do not copy old default files over the new ones. Then add the 26.2 settings:
+Copy only your overrides into the new `alfresco-global.properties`. Do not copy old default files over the new ones. Then add the 26.3 settings:
 
 ```properties
 index.subsystem.name=elasticsearch
@@ -98,19 +103,19 @@ If you have a custom `log4j.properties` file (Log4j 1 format), convert it to Log
 
 ### 5. Install your add-ons
 
-Install only add-ons built for 26.2: Java 21 and the `jakarta` servlet API. See "Check your add-ons".
+Install only add-ons built for 26.3: Java 21 and the `jakarta` servlet API. See "Check your add-ons".
 
 ### 6. Start the repository
 
 On the first start the repository upgrades the database schema. Check the log for a line like this one:
 
 ```text
-Alfresco Content Services started (Community). Current version: 26.2.0 (...) schema 21,100. Originally installed version: 6.1.2 (...) schema 13,001.
+Alfresco Content Services started (Community). Current version: 26.3.0 (...) schema 21,200. Originally installed version: 6.1.2 (...) schema 13,001.
 ```
 
 ### 7. Build the search index
 
-This step is required. See the next section.
+This step is required when you come from Search Services (Solr). See the next section.
 
 ### 8. Validate
 
@@ -124,7 +129,7 @@ The batch indexer does not index existing content by default. On its first start
 
 To index the existing content, seed the indexer cursor at the first repository transaction and remove the gap limit during the initial index. The full explanation is in the Alfresco Search Community guide, section "Migrating from Solr to OpenSearch": https://community.hyland.com/discussion/500354
 
-1. Start 26.2 with the `elasticsearch` subsystem, then start the batch indexer once, so it creates its state index. Then stop the batch indexer.
+1. Start 26.3 with the `elasticsearch` subsystem, then start the batch indexer once, so it creates its state index. Then stop the batch indexer.
 
 2. Find the first transaction time (milliseconds) and subtract one minute:
 
@@ -175,17 +180,17 @@ Notes:
 
 1. If 5.2 still uses Solr 4, move to Alfresco Search Services before you upgrade the repository to 7.4.
 2. Upgrade 5.2 to 7.4.2 (the latest 7.4 patch) and start it once, so the database schema is upgraded.
-3. Upgrade 7.4.2 to 26.2 with the steps on this page.
+3. Upgrade 7.4.2 to 26.3 with the steps on this page.
 
 This path was not rehearsed.
 
 ## Check your add-ons
 
-An add-on built for an old version can stop the repository or Share from starting on 26.2. Check each one against three things:
+An add-on built for an old version can stop the repository or Share from starting on 26.3. Check each one against three things:
 
 1. **Java version.** The add-on must not use a newer Java than the target. Java 11 classes run on Java 21; Java 21 classes do not run on Java 17. Class file versions: 55 = Java 11, 61 = Java 17, 65 = Java 21.
 2. **Servlet API.** From 23.x, Tomcat uses `jakarta.*`. An add-on that uses `javax.servlet` (or other `javax` Jakarta EE packages) must be rebuilt for `jakarta`. In the rehearsal, a small add-on with a `javax.servlet.Filter` bean stopped the 26.2 repository from starting (`NoClassDefFoundError: javax/servlet/Filter`); the same add-on built for `jakarta` loaded.
-3. **Libraries and beans.** Libraries bundled in an AMP can conflict with the libraries in the 26.2 WAR, and an add-on can overwrite repository beans or use internal classes that changed.
+3. **Libraries and beans.** Libraries bundled in an AMP can conflict with the libraries in the 26.3 WAR, and an add-on can overwrite repository beans or use internal classes that changed.
 
 Use the Alfresco Extension Inspector (https://github.com/Alfresco/alfresco-extension-inspector) for items 2 and 3:
 
@@ -204,7 +209,7 @@ scripts/build-inventories.sh alfresco-extension-inspector-2.8.0.jar
 scripts/addon-check.sh alfresco-extension-inspector-2.8.0.jar my-addon.amp 26.2
 ```
 
-Check Share add-ons against the Share inventory, and repository add-ons against the repository inventory.
+Check Share add-ons against the Share inventory, and repository add-ons against the repository inventory. The inventories in the test project go up to 26.2. 26.3 has the same Java and servlet API, so the 26.2 inventories are a good first check, but libraries in the WAR changed (for example Netty 4.2).
 
 How to read the findings:
 

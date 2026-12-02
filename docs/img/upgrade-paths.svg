@@ -1,86 +1,93 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="770" viewBox="0 0 1240 770">
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="852" viewBox="0 0 1240 852">
 <defs>
 <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#9AA5B1"/></marker>
 <filter id="shadow" x="-5%" y="-10%" width="110%" height="130%"><feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1F2933" flood-opacity="0.12"/></filter>
 </defs>
-<rect width="1240" height="770" fill="#F7F9FB"/>
+<rect width="1240" height="852" fill="#F7F9FB"/>
 <text x="40" y="56" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#1F2933" text-anchor="start">Upgrade Path</text>
-<text x="40" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5F6B7A" text-anchor="start">To Alfresco Community 26.2, with the fewest steps from each version.</text>
+<text x="40" y="84" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#5F6B7A" text-anchor="start">To Alfresco Community 26.3, with the fewest steps from each version.</text>
 <line x1="340" y1="181.0" x2="855" y2="181.0" stroke="#9AA5B1" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="602.0" y="172.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">1 step</text>
 <rect x="40" y="150" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" filter="url(#shadow)"/>
-<text x="56" y="173" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">26.1.x</text>
+<text x="56" y="173" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">26.2.x</text>
 <text x="56" y="191" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 21 / Tomcat 11</text>
-<text x="56" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Search Services 2.0</text>
+<text x="56" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Alfresco Search Community</text>
 <line x1="340" y1="263.0" x2="855" y2="263.0" stroke="#9AA5B1" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="602.0" y="254.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">1 step</text>
 <rect x="40" y="232" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" filter="url(#shadow)"/>
-<text x="56" y="255" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">25.x</text>
-<text x="56" y="273" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 17 / Tomcat 10.1 (jakarta)</text>
+<text x="56" y="255" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">26.1.x</text>
+<text x="56" y="273" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 21 / Tomcat 11</text>
 <text x="56" y="288" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Search Services 2.0</text>
 <line x1="340" y1="345.0" x2="855" y2="345.0" stroke="#9AA5B1" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="602.0" y="336.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">1 step</text>
 <rect x="40" y="314" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" filter="url(#shadow)"/>
-<text x="56" y="337" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">23.x</text>
+<text x="56" y="337" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">25.x</text>
 <text x="56" y="355" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 17 / Tomcat 10.1 (jakarta)</text>
 <text x="56" y="370" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Search Services 2.0</text>
 <line x1="340" y1="427.0" x2="855" y2="427.0" stroke="#9AA5B1" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="602.0" y="418.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">1 step</text>
 <rect x="40" y="396" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" filter="url(#shadow)"/>
-<text x="56" y="419" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">7.x  (latest patch 7.4.2)</text>
-<text x="56" y="437" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 17 / Tomcat 9 (javax)</text>
+<text x="56" y="419" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">23.x</text>
+<text x="56" y="437" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 17 / Tomcat 10.1 (jakarta)</text>
 <text x="56" y="452" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Search Services 2.0</text>
 <line x1="340" y1="509.0" x2="855" y2="509.0" stroke="#9AA5B1" stroke-width="2.2" marker-end="url(#arrow)"/>
 <text x="602.0" y="500.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">1 step</text>
 <rect x="40" y="478" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" filter="url(#shadow)"/>
-<text x="56" y="501" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">6.x</text>
-<text x="56" y="519" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 11 / Tomcat 8.5 (javax)</text>
-<text x="56" y="534" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Search Services 1.x</text>
-<line x1="340" y1="591.0" x2="536" y2="591.0" stroke="#9AA5B1" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
-<line x1="755" y1="591.0" x2="855" y2="591.0" stroke="#9AA5B1" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
-<text x="809.5" y="582.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">step 2</text>
-<rect x="545" y="560" width="210" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" stroke-dasharray="6 5" filter="url(#shadow)"/>
-<text x="561" y="583" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">7.4.2</text>
-<text x="561" y="601" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 17 / Tomcat 9</text>
-<text x="561" y="616" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Start once: schema upgrade</text>
-<rect x="385.9" y="579.0" width="113.2" height="24" rx="12" fill="#FDEBDD" stroke="#C2570C" stroke-width="1.2"/>
-<circle cx="398.9" cy="591.0" r="4" fill="#C2570C"/>
-<text x="448.5" y="595.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C2570C" text-anchor="middle">Solr reindex</text>
-<rect x="40" y="560" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" stroke-dasharray="6 5" filter="url(#shadow)"/>
-<text x="56" y="583" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">5.2</text>
-<text x="56" y="601" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 8 / Tomcat 7</text>
-<text x="56" y="616" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Solr 4 or Search Services 1.x</text>
-<rect x="869" y="144" width="6" height="484" rx="3" fill="#1F5BC6"/>
-<rect x="690.2" y="108" width="283.6" height="24" rx="12" fill="#E3EDFC" stroke="#1F5BC6" stroke-width="1.2"/>
-<circle cx="703.2" cy="120" r="4" fill="#1F5BC6"/>
-<text x="838" y="124.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F5BC6" text-anchor="middle">OpenSearch initial index, every path</text>
+<text x="56" y="501" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">7.x  (latest patch 7.4.2)</text>
+<text x="56" y="519" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 17 / Tomcat 9 (javax)</text>
+<text x="56" y="534" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Search Services 2.0</text>
+<line x1="340" y1="591.0" x2="855" y2="591.0" stroke="#9AA5B1" stroke-width="2.2" marker-end="url(#arrow)"/>
+<text x="602.0" y="582.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">1 step</text>
+<rect x="40" y="560" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" filter="url(#shadow)"/>
+<text x="56" y="583" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">6.x</text>
+<text x="56" y="601" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 11 / Tomcat 8.5 (javax)</text>
+<text x="56" y="616" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Search Services 1.x</text>
+<line x1="340" y1="673.0" x2="536" y2="673.0" stroke="#9AA5B1" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<line x1="755" y1="673.0" x2="855" y2="673.0" stroke="#9AA5B1" stroke-width="2.2" stroke-dasharray="7 6" marker-end="url(#arrow)"/>
+<text x="809.5" y="664.0" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#5F6B7A" text-anchor="middle">step 2</text>
+<rect x="545" y="642" width="210" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" stroke-dasharray="6 5" filter="url(#shadow)"/>
+<text x="561" y="665" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">7.4.2</text>
+<text x="561" y="683" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 17 / Tomcat 9</text>
+<text x="561" y="698" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Start once: schema upgrade</text>
+<rect x="385.9" y="661.0" width="113.2" height="24" rx="12" fill="#FDEBDD" stroke="#C2570C" stroke-width="1.2"/>
+<circle cx="398.9" cy="673.0" r="4" fill="#C2570C"/>
+<text x="448.5" y="677.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C2570C" text-anchor="middle">Solr reindex</text>
+<rect x="40" y="642" width="300" height="62" rx="10" fill="#FFFFFF" stroke="#AEB8C4" stroke-width="1.5" stroke-dasharray="6 5" filter="url(#shadow)"/>
+<text x="56" y="665" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1F2933" text-anchor="start">5.2</text>
+<text x="56" y="683" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Java 8 / Tomcat 7</text>
+<text x="56" y="698" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#5F6B7A" text-anchor="start">Search: Solr 4 or Search Services 1.x</text>
+<rect x="869" y="144" width="6" height="566" rx="3" fill="#1F5BC6"/>
+<rect x="693.8" y="108" width="276.5" height="24" rx="12" fill="#E3EDFC" stroke="#1F5BC6" stroke-width="1.2"/>
+<circle cx="706.8" cy="120" r="4" fill="#1F5BC6"/>
+<text x="838" y="124.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F5BC6" text-anchor="middle">OpenSearch initial index, from Solr</text>
 <circle cx="872" cy="181.0" r="6" fill="#F7F9FB" stroke="#1F5BC6" stroke-width="2.5"/>
 <circle cx="872" cy="263.0" r="6" fill="#F7F9FB" stroke="#1F5BC6" stroke-width="2.5"/>
 <circle cx="872" cy="345.0" r="6" fill="#F7F9FB" stroke="#1F5BC6" stroke-width="2.5"/>
 <circle cx="872" cy="427.0" r="6" fill="#F7F9FB" stroke="#1F5BC6" stroke-width="2.5"/>
 <circle cx="872" cy="509.0" r="6" fill="#F7F9FB" stroke="#1F5BC6" stroke-width="2.5"/>
 <circle cx="872" cy="591.0" r="6" fill="#F7F9FB" stroke="#1F5BC6" stroke-width="2.5"/>
-<rect x="900" y="144" width="300" height="484" rx="16" fill="#E8F1FD" stroke="#1F5BC6" stroke-width="2" filter="url(#shadow)"/>
-<text x="926" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#1F5BC6" text-anchor="start">26.2</text>
+<circle cx="872" cy="673.0" r="6" fill="#F7F9FB" stroke="#1F5BC6" stroke-width="2.5"/>
+<rect x="900" y="144" width="300" height="566" rx="16" fill="#E8F1FD" stroke="#1F5BC6" stroke-width="2" filter="url(#shadow)"/>
+<text x="926" y="206" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#1F5BC6" text-anchor="start">26.3</text>
 <text x="926" y="240" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#1F2933" text-anchor="start">Java 21 / Tomcat 11 (jakarta)</text>
 <text x="926" y="270" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1F2933" text-anchor="start">Alfresco Search Community</text>
 <text x="926" y="291" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">OpenSearch or Elasticsearch</text>
 <text x="926" y="312" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">Solr is no longer supported</text>
 <rect x="918" y="347" width="264" height="139" rx="10" fill="#F0F5FE" stroke="#1F5BC6" stroke-opacity="0.35"/>
-<text x="934" y="372" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1F5BC6" text-anchor="start">On arrival: initial search index</text>
+<text x="934" y="372" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1F5BC6" text-anchor="start">From Solr: initial search index</text>
 <text x="934" y="395" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="start">1. Seed the cursor at the first</text>
 <text x="934" y="416" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="start">&#160;&#160;&#160;&#160;transaction</text>
 <text x="934" y="437" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="start">2. maxGapAge=0, maxWindow=7d</text>
 <text x="934" y="458" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="start">3. Compare index count and nodes</text>
 <text x="934" y="479" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#1F2933" text-anchor="start">4. Check the dead-letter index</text>
-<line x1="40" y1="674" x2="90" y2="674" stroke="#9AA5B1" stroke-width="2.2"/>
-<text x="100" y="678.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">Rehearsed on Docker</text>
-<line x1="300" y1="674" x2="350" y2="674" stroke="#9AA5B1" stroke-width="2.2" stroke-dasharray="7 6"/>
-<text x="360" y="678.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">Documented, not rehearsed</text>
-<rect x="40.0" y="694" width="113.2" height="24" rx="12" fill="#FDEBDD" stroke="#C2570C" stroke-width="1.2"/>
-<circle cx="53.0" cy="706" r="4" fill="#C2570C"/>
-<text x="102.6" y="710.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C2570C" text-anchor="middle">Solr reindex</text>
-<text x="167.2" y="710.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">Only if you keep Solr at the 7.4.2 stop (Solr 4 to Search Services).</text>
-<rect x="40" y="729" width="6" height="26" rx="3" fill="#1F5BC6"/>
-<text x="60" y="746.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">OpenSearch initial index: required on every path into 26.2. The index is built again, and old content is not indexed by default.</text>
+<line x1="40" y1="756" x2="90" y2="756" stroke="#9AA5B1" stroke-width="2.2"/>
+<text x="100" y="760.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">Rehearsed on Docker</text>
+<line x1="300" y1="756" x2="350" y2="756" stroke="#9AA5B1" stroke-width="2.2" stroke-dasharray="7 6"/>
+<text x="360" y="760.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">Documented, not rehearsed</text>
+<rect x="40.0" y="776" width="113.2" height="24" rx="12" fill="#FDEBDD" stroke="#C2570C" stroke-width="1.2"/>
+<circle cx="53.0" cy="788" r="4" fill="#C2570C"/>
+<text x="102.6" y="792.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#C2570C" text-anchor="middle">Solr reindex</text>
+<text x="167.2" y="792.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">Only if you keep Solr at the 7.4.2 stop (Solr 4 to Search Services).</text>
+<rect x="40" y="811" width="6" height="26" rx="3" fill="#1F5BC6"/>
+<text x="60" y="828.5" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#5F6B7A" text-anchor="start">OpenSearch initial index: required on every path from Search Services (Solr) into 26.3. The index is built again, and old content is not indexed by default.</text>
 </svg>
